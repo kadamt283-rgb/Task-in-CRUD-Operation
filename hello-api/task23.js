@@ -37,6 +37,7 @@ app.get('/profile', authMiddleware, (req, res) => {
         message: "Protected user data accessed",
         user
     });
+    
 });
 
 app.post('/login', (req, res) => {
